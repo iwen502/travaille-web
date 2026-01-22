@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add a New Book</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            text-align: center;
+        }
+
+        form {
+            display: inline-block;
+            text-align: left;
+            margin-top: 30px;
+        }
+
+        label {
+            display: inline-block;
+            width: 160px;
+            margin-top: 12px;
+        }
+
+        input, select {
+            padding: 4px;
+            width: 220px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 5px 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Add a New Book</h1>
+
+<form>
+
+    <label>Title:</label>
+    <input type="text" placeholder="Enter book title" minlength="3" required>
+    <br>
+
+    <label>Author:</label>
+    <input type="text" placeholder="Enter author's name"
+           pattern="[A-Za-z ]{3,}" required>
+    <br>
+
+    <label>Publication Date:</label>
+    <input type="date" required>
+    <br>
+
+    <label>Language:</label>
+    <input type="radio" name="lang" required> AN
+    <input type="radio" name="lang"> FR
+    <br>
+
+    <label>Status:</label>
+    <select>
+        <option selected>Available</option>
+        <option>Unavailable</option>
+    </select>
+    <br>
+
+    <label>Number of Copies:</label>
+    <input type="number" placeholder="Enter number of copies" min="1" required>
+    <br>
+
+    <label>Category:</label>
+    <select>
+        <option selected>Science</option>
+        <option>Literature</option>
+        <option>Technology</option>
+        <option>History</option>
+        <option>Arts</option>
+    </select>
+    <br><br>
+
+    <button type="submit">Add Book</button>
+
+</form>
+
+</body>
+</html>
